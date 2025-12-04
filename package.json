@@ -1,5 +1,5 @@
 {
-  "name": "mcp-server-shufersal",
+  "name": "@iflow-mcp/shufersal-mcp",
   "version": "0.0.1",
   "description": "MCP server for shufersal automation using Puppeteer",
   "license": "MIT",
